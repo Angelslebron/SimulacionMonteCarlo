@@ -19,5 +19,5 @@ Simulación espacial de un brote epidémico sobre una grilla 2D de **1000 × 100
    `python viz/animate_comparison.py --out results/comparison.gif`
 
 ## Entorno experimental
-- CPU / Núcleos disponibles: [completar, ej. 4 núcleos lógicos]
+- CPU / Núcleos disponibles: 4 núcleos lógicos
 - Parámetros base: `1000x1000`, `365` días, `beta=0.12`, `p_rec=0.07`, `p_death=0.01`, `initial_infected=50`, `seed=42`.
